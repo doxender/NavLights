@@ -143,9 +143,21 @@ def button_label():
     adb("shell", "uiautomator", "dump", "/sdcard/navlights_ui.xml")
     xml = adb("exec-out", "cat", "/sdcard/navlights_ui.xml")
     adb("shell", "rm", "-f", "/sdcard/navlights_ui.xml")
-    m = re.search(r'<node[^>]*?text="([^"]*)"[^>]*?class="android\.widget\.Button"[^>]*?package="'
-                  + re.escape(PKG) + '"', xml)
-    return m.group(1) if m else None
+    return label_in_dump(xml)
+
+
+def label_in_dump(xml):
+    """Find NavLights' button in a uiautomator dump. Each node's attributes are read by name, so their order in the
+    dump doesn't matter.
+
+    In:  xml, the dump's text.
+    Out: the button's text, or None when no node is an android.widget.Button of this package.
+    """
+    for node in re.finditer(r"<node\s([^>]*)>", xml):
+        attrs = dict(re.findall(r'([\w:-]+)="([^"]*)"', node.group(1)))
+        if attrs.get("class") == "android.widget.Button" and attrs.get("package") == PKG:
+            return attrs.get("text")
+    return None
 
 
 def window_flags():
