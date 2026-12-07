@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The launcher icon: red half, green half, as the boat sees its own sides (port left). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M0,0h54v108h-54z" />
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M54,0h54v108h-54z" />
+</vector>

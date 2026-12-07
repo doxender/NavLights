@@ -1,0 +1,11 @@
+# Build output and machine-local files
+build/
+app/build/
+.gradle/
+local.properties
+build.log
+*.apk
+__pycache__/
+# Signing material never goes in this repository
+*.jks
+*.keystore
