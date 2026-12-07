@@ -37,6 +37,10 @@ four times.
 
 Checked on a Galaxy S25 Ultra (Android 17).
 
+## Authors
+
+Dan Oxender and Clay Holden (AI engineer, ComTek International), December 2026. Icon by Jenny, code review by Mira.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
