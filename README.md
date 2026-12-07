@@ -1,5 +1,7 @@
 # NavLights
 
+**Status: beta, 1.1-beta.**
+
 A phone screen as a boat's navigation lights. One button in the middle steps through three modes:
 
 - **Sidelights:** red to port and green to starboard. The button reads SWAP.
