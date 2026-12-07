@@ -51,6 +51,11 @@ def density_scale():
 def look(dp):
     raw = adb("exec-out", "screencap", binary=True)
     w, h, fmt = struct.unpack("<III", raw[:12])
+    # The samples below read 4 bytes per pixel in R, G, B order. That holds for RGBA_8888 (1) and RGBX_8888 (2),
+    # what screencap writes on current phones; any other format would misread the colours, so refuse it.
+    if fmt not in (1, 2):
+        raise SystemExit(f"screencap pixel format {fmt} is not RGBA_8888 (1) or RGBX_8888 (2); this check can't "
+                         f"read it")
     header = len(raw) - w * h * 4
     if header not in (12, 16):
         raise SystemExit(f"unexpected screencap size: {len(raw)} bytes for {w}x{h} format {fmt}")

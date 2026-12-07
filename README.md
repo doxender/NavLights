@@ -15,6 +15,9 @@ toward it.
 
 A phone screen is not a certified navigation light. Use NavLights as a backup, not as your vessel's required lights.
 
+Hours at full brightness with a fixed picture can burn into an OLED screen, so run it while you need it, not for days
+on end.
+
 ## Build
 
 Java, no library dependencies. With the Android SDK (platform 36) and Gradle 9.6:
