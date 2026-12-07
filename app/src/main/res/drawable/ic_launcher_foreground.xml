@@ -1,11 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The SWAP button's shape in the middle of the icon. -->
+<!-- NavLights launcher icon, foreground layer. Made by make_icon.py 1.0.1 (Jenny, 2026-12-06) for Dan. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
     <path
-        android:fillColor="#000000"
-        android:pathData="M42,47h24v14h-24z" />
+        android:fillColor="#FF0000"
+        android:fillAlpha="0.20"
+        android:pathData="M45.2,44.6 L45.2,17.6 A27,27 0 0,0 20.26,54.93 Z" />
+    <path
+        android:fillColor="#FF0000"
+        android:fillAlpha="0.24"
+        android:pathData="M45.2,44.6 L45.2,26.6 A18,18 0 0,0 28.57,51.49 Z" />
+    <path
+        android:fillColor="#FF0000"
+        android:fillAlpha="0.36"
+        android:pathData="M45.2,44.6 L45.2,35.1 A9.5,9.5 0 0,0 36.42,48.24 Z" />
+    <path
+        android:fillColor="#00FF00"
+        android:fillAlpha="0.15"
+        android:pathData="M62.8,44.6 L62.8,17.6 A27,27 0 0,1 87.74,54.93 Z" />
+    <path
+        android:fillColor="#00FF00"
+        android:fillAlpha="0.19"
+        android:pathData="M62.8,44.6 L62.8,26.6 A18,18 0 0,1 79.43,51.49 Z" />
+    <path
+        android:fillColor="#00FF00"
+        android:fillAlpha="0.30"
+        android:pathData="M62.8,44.6 L62.8,35.1 A9.5,9.5 0 0,1 71.58,48.24 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.22"
+        android:pathData="M47.6,81.2 L48.8,81.2 L41.6,93 L40.4,93 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.22"
+        android:pathData="M59.2,81.2 L60.4,81.2 L67.6,93 L66.4,93 Z" />
+    <path
+        android:fillColor="#FF0000"
+        android:fillAlpha="0.35"
+        android:pathData="M40.4,44.6 A4.8,4.8 0 1,0 50,44.6 A4.8,4.8 0 1,0 40.4,44.6 Z" />
+    <path
+        android:fillColor="#00FF00"
+        android:fillAlpha="0.35"
+        android:pathData="M58,44.6 A4.8,4.8 0 1,0 67.6,44.6 A4.8,4.8 0 1,0 58,44.6 Z" />
+    <path
+        android:fillColor="#B9C9DE"
+        android:pathData="M54,27 C58.4,33.5 64.5,44 64.5,57 L64.3,74.5 C64.2,78.6 61.8,80.5 58.2,80.5 L49.8,80.5 C46.2,80.5 43.8,78.6 43.7,74.5 L43.5,57 C43.5,44 49.6,33.5 54,27 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30.36 C57.28,35.74 63.1,45.4 63.1,57 L62.9,74.22 C62.8,77.48 60.4,79.1 56.8,79.1 L51.2,79.1 C47.6,79.1 45.2,77.48 45.1,74.22 L44.9,57 C44.9,45.4 50.72,35.74 54,30.36 Z" />
+    <path
+        android:fillColor="#1B3558"
+        android:pathData="M51.2,52 L56.8,52 A2.4,2.4 0 0,1 59.2,54.4 L59.2,63.6 A2.4,2.4 0 0,1 56.8,66 L51.2,66 A2.4,2.4 0 0,1 48.8,63.6 L48.8,54.4 A2.4,2.4 0 0,1 51.2,52 Z" />
+    <path
+        android:fillColor="#C9D7EA"
+        android:pathData="M48.8,55.4 L59.2,55.4 L59.2,63.6 A2.4,2.4 0 0,1 56.8,66 L51.2,66 A2.4,2.4 0 0,1 48.8,63.6 L48.8,55.4 Z" />
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M42.6,44.6 A2.6,2.6 0 1,0 47.8,44.6 A2.6,2.6 0 1,0 42.6,44.6 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.90"
+        android:pathData="M44.25,44.6 A0.95,0.95 0 1,0 46.15,44.6 A0.95,0.95 0 1,0 44.25,44.6 Z" />
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M60.2,44.6 A2.6,2.6 0 1,0 65.4,44.6 A2.6,2.6 0 1,0 60.2,44.6 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.90"
+        android:pathData="M61.85,44.6 A0.95,0.95 0 1,0 63.75,44.6 A0.95,0.95 0 1,0 61.85,44.6 Z" />
 </vector>
